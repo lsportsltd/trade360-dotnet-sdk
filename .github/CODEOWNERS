@@ -4,9 +4,13 @@
 # END PLATFORM-BEE MANAGED CODEOWNERS
 
 # BEGIN PLATFORM-BEE MANAGED WORKFLOWS
-.github/workflows/** @lsportsltd/trade-leads @lsportsltd/devops
-.github/workflows/ci.yaml @lsportsltd/trade-leads
+.github/workflows/** @lsportsltd/devops
 .github/workflows/ci.yml @lsportsltd/trade-leads
-.github/workflows/cd.yaml @lsportsltd/trade-leads
+.github/workflows/ci.yaml @lsportsltd/trade-leads
+.github/workflows/ci.*.yml @lsportsltd/trade-leads
+.github/workflows/ci.*.yaml @lsportsltd/trade-leads
 .github/workflows/cd.yml @lsportsltd/trade-leads
+.github/workflows/cd.yaml @lsportsltd/trade-leads
+.github/workflows/cd.*.yml @lsportsltd/trade-leads
+.github/workflows/cd.*.yaml @lsportsltd/trade-leads
 # END PLATFORM-BEE MANAGED WORKFLOWS

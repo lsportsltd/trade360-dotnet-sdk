@@ -1,0 +1,86 @@
+{
+  "Header": {
+    "Type": 36,
+    "MsgGuid": "66666666-7777-8888-9999-000000000000",
+    "ServerTimestamp": 1768471200123
+  },
+  "Body": [
+    {
+      "FixtureId": 12345678,
+      "Livescore": null,
+      "Markets": [
+        {
+          "Id": 3,
+          "Name": "Asian Handicap",
+          "MainLine": "-0.25 (0-0)",
+          "Status": 1,
+          "Bets": [
+            {
+              "Id": 10000000112345678,
+              "Name": "1",
+              "Line": "-1.0 (0-0)",
+              "BaseLine": "-1.0 (0-0)",
+              "Status": 1,
+              "BetStatusId": 1,
+              "StartPrice": "2.25",
+              "Price": "2.31",
+              "ProviderBetId": "0",
+              "LastUpdate": "2026-01-15T10:00:00.1234567",
+              "CalculatedMargin": 5.0,
+              "Probability": 0.41234,
+              "Order": 1,
+              "PushProbability": 0.25678
+            },
+            {
+              "Id": 10000000212345678,
+              "Name": "1",
+              "Line": "-0.25 (0-0)",
+              "BaseLine": "-0.25 (0-0)",
+              "Status": 1,
+              "BetStatusId": 1,
+              "StartPrice": "1.8",
+              "Price": "1.82",
+              "ProviderBetId": "0",
+              "LastUpdate": "2026-01-15T10:00:00.1234567",
+              "CalculatedMargin": 5.0,
+              "Probability": 0.52345,
+              "Order": 1,
+              "HalfLossProbability": 0.26789
+            },
+            {
+              "Id": 10000000312345678,
+              "Name": "2",
+              "Line": "0.25 (0-0)",
+              "BaseLine": "-0.25 (0-0)",
+              "Status": 1,
+              "BetStatusId": 1,
+              "StartPrice": "2.05",
+              "Price": "2",
+              "ProviderBetId": "0",
+              "LastUpdate": "2026-01-15T10:00:00.1234567",
+              "CalculatedMargin": 5.0,
+              "Probability": 0.47655,
+              "Order": 2,
+              "HalfWinProbability": 0.27891
+            },
+            {
+              "Id": 10000000412345678,
+              "Name": "1",
+              "Line": "-0.5 (0-0)",
+              "BaseLine": "-0.5 (0-0)",
+              "Status": 1,
+              "BetStatusId": 1,
+              "StartPrice": "1.95",
+              "Price": "2",
+              "ProviderBetId": "0",
+              "LastUpdate": "2026-01-15T10:00:00.1234567",
+              "CalculatedMargin": 5.0,
+              "Probability": 0.47654,
+              "Order": 1
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

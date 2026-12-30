@@ -17,6 +17,25 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [Release Version 2.5.17]
+
+### [Trade360SDK.Common.Entities - v2.3.17]
+
+#### Added
+
+- **`Bet.PushProbability`**, **`Bet.HalfWinProbability`** and **`Bet.HalfLossProbability`**: optional settlement probabilities on Asian Handicap bets, on feed market updates and snapshot market responses (`GetFixtureMarkets` / `GetEvents`). They give the chance of a push (stake returned), a half win or a half loss. `Bet.Probability` is unchanged.
+  - A field with no value is left out of the message and is never sent as `null`. The SDK reads it as `null`.
+  - A real value of 0 is sent and reads as `0`. A missing field does not mean 0.
+  - When a newer market update for the same bet leaves a field out, the earlier value no longer applies. Clear that field in your stored bet. Updating the stored bet in place (for example with `JsonConvert.PopulateObject`) keeps the old value.
+  - At the time of this release, values are sent for pre-match only, for packages that receive probabilities: football markets 3, 64 and 65, American football and basketball market 342, and ice hockey market 3.
+- To get these fields, update `Trade360SDK.Common` to 2.3.17: `dotnet add package Trade360SDK.Common --version 2.3.17`.
+
+### Backward Compatibility (v2.5.17)
+
+All changes are backward compatible. Payloads without these fields leave the properties `null`, and `null` values are omitted when a bet is serialized with `System.Text.Json`. Existing `Probability` behavior is unchanged.
+
+---
+
 ## [Release Version 2.5.16]
 
 ### [Trade360SDK.Common.Entities - v2.3.16]

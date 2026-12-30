@@ -29,10 +29,4 @@
     <ProjectReference Include="../../src/Trade360SDK.Feed/Trade360SDK.Feed.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <None Update="Fixtures\**\*">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-  </ItemGroup>
-
 </Project>

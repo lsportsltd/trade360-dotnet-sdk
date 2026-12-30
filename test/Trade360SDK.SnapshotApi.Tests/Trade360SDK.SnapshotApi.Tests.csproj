@@ -27,10 +27,4 @@
     <ProjectReference Include="../../src/Trade360SDK.SnapshotApi/Trade360SDK.SnapshotApi.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <None Update="Fixtures\**\*">
-      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
-    </None>
-  </ItemGroup>
-
 </Project>
